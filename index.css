@@ -1,0 +1,110 @@
+@font-face {
+  font-family: "CursedTimer"; /* The name you want to use in your CSS */
+  src: url("font/CursedTimerUlil-Aznm.ttf") format("truetype"); /* Path to your font file and format */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Optional: Controls font loading behavior for better performance */
+}
+
+body {
+    width: 641px;
+    height: 448px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    color: white;
+    text-align: center;
+    border: 10px solid white;
+    border-radius: 20px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top:15px;
+}
+
+#timerReset {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.guest {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top: 15px;
+
+}
+
+.score-bckg {
+    background-color: black;
+    height: 120px;
+    width: 155px;
+    margin-top: 3px;
+    margin-bottom: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    font-weight: bold;
+    font-family: "CursedTimer";
+}
+
+#showTimer, #showPeriod {
+    margin-top: 70px;
+    background-color: black;
+    height: 62px;
+    width: 121px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "CursedTimer";
+}
+
+#guest-fouls, #home-fouls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#one-point-guest, #two-point-guest, #three-point-guest, #one-point-home,#two-point-home, #three-point-home, #fl-score-home, #fl-score-guest {
+    width: 45px;
+    height: 45px;
+    background-color: #1B244A;
+    border: 3px solid white;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    font-family: "CursedTimer";
+}
+
+#timerReset {
+    font-family: "CursedTimer";
+}
+
+#timer, #period, #reset {
+    width: 85px;
+    height: 31px;
+    background-color: #F94F6D;
+    border-radius: 5px;
+}
+
+#fl-button-guest,  #fl-button-home{
+    width: 40px;
+    height: 30px;
+    background-color: #F94F6D;
+    border-radius: 5px;
+}
+
+#fl-score-home, #fl-score-guest {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "CursedTimer";
+}

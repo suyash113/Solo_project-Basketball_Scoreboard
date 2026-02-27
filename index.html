@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyash's Basketball Scoreboard</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="home">
+        <h3>HOME</h3>
+        <div class="score-bckg">
+            <div id="score-home">0</div>
+        </div>
+        <div class="point-buttons">
+            <button id="one-point-home" onclick="onePointHome()">+1</button>
+            <button id="two-point-home" onclick="twoPointHome()">+2</button>
+            <button id="three-point-home" onclick="threePointHome()">+3</button>
+        </div>
+        <div id="home-fouls">
+            <p id="fl-score-home">0</p>
+            <button id="fl-button-home" onclick="flScoreHomeUpdate()">FL</button>
+        </div>
+    </div>
+
+    <div id="timerReset">
+        <div id="show-timer">0</div>
+        <button id="timer" onclick="timerSet()">Start</button>
+        <div id="show-period">0</div>
+        <button id="period" onclick="period()">Period</button>
+        <button id="reset" onclick="reset()">Reset</button>
+    </div>
+
+    <div class="guest">
+        <h3>GUEST</h3>
+        <div class="score-bckg">
+            <div id="score-guest">0</div>
+        </div>
+        <div class="point-buttons">
+            <button id="one-point-guest" onclick="onePointGuest()">+1</button>
+            <button id="two-point-guest" onclick="twoPointGuest()">+2</button>
+            <button id="three-point-guest" onclick="threePointGuest()">+3</button>
+        </div>
+        <div id="guest-fouls">
+            <p id="fl-score-guest">0</p>
+            <button id="fl-button-guest" onclick="flScoreGuestUpdate()">FL</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
